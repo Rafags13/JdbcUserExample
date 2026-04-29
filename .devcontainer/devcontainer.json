@@ -1,0 +1,12 @@
+{
+  "name": "Java 17 Container",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "java",
+  "workspaceFolder": "/app",
+
+  "customizations": {
+    "vscode": {
+      "extensions": ["vscjava.vscode-java-pack"]
+    }
+  }
+}
